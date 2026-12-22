@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-이 저장소는 공장·협력업체 이메일 업무용 지침과 템플릿을 보관합니다. 코드는 아직 없습니다.
+이 저장소는 공장·협력업체 이메일 업무용 지침과 템플릿을 보관합니다. `tools/`에 03·04 파일을 다루는 Python 스크립트가 있습니다.
 
 ## 작업 전에 읽을 것
 
@@ -13,3 +13,12 @@
 - 상태 값은 `Requested`, `Confirmed`, `In Progress`, `Completed`, `Pending`, `Delayed` 여섯 가지만 씁니다.
 - 확인되지 않은 날짜나 약속을 템플릿·이력에 채워 넣지 않습니다. 비워 두거나 `[확인 필요]`로 씁니다.
 - 실제 거래 데이터(담당자 연락처, 단가, PO 내역)는 사용자가 요청할 때만 커밋합니다.
+
+## 테스트
+
+```
+pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+테스트 데이터(`tests/fixtures/`)는 가상의 거래만 씁니다. 실제 03·04 파일 내용을 넣지 않습니다.
